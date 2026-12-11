@@ -25,7 +25,7 @@ spec:
       containers:
         - name: app
           # 6. your M3 image: ghcr.io/<owner>/<project> in lowercase, a colon, the FULL 40-character SHA
-          image: ghcr.io/genieinab0ttle/notes-api:16349c6240e2ec681045a96f68c69378ea228004
+          image: ghcr.io/genieinab0ttle/notes-api:1cfc0934ac47fa8a6e654f05f4f14046a2664ce5
           ports:
             - name: http
               containerPort: 8080    # 7. the number your ConfigMap gives PORT

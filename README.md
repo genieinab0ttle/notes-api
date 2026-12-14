@@ -46,7 +46,7 @@ The application should be `Synced` and `Healthy` in Argo CD.
 
 Argo CD deploys what is on the `main` branch, from the `k8s/` folder.
 
-To roll back, undo the commit that deployed the bad version, with a new commit:
+To roll back, undo the commit that deployed the bad version, with a new commit:.
 
 ```bash
 git log --oneline -- k8s/
